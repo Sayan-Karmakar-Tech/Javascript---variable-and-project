@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+
+
+    <h1> please open console</h1>
+    <button onclick="
+        console.log(`${result} 1 `)
+        result += ' 1 '">1</button>
+    
+    <button onclick="
+        console.log(`${result} 2 `)
+        result += ' 2 '">2</button>
+
+    <button onclick="
+        console.log(`${result} 3 `)
+        result += ' 3 '">3</button>
+
+    <button onclick="
+        console.log(`${result} + `)
+        result += ' + '">+</button>
+        
+    <br>
+
+    <button onclick="
+        console.log(`${result} 4 `)
+        result += ' 4 '">4</button>
+    
+    <button onclick="
+        console.log(`${result} 5 `)
+        result += ' 5 '">5</button>
+
+    <button onclick="
+        console.log(`${result} 6 `)
+        result += ' 6 '">6</button>
+
+    <button onclick="
+        console.log(`${result} - `)
+        result += ' - '">-</button>
+        
+    <br>
+
+    <button onclick="
+        console.log(`${result} 7 `)
+        result += ' 7 '">7</button>
+    
+    <button onclick="
+        console.log(`${result} 8 `)
+        result += ' 8 '">8</button>
+
+    <button onclick="
+        console.log(`${result} 9 `)
+        result += ' 9 '">9</button>
+
+    <button onclick="
+        console.log(`${result} * `)
+        result += ' * '">*</button>
+        
+    <br>
+
+    <button onclick="
+        console.log(`${result} 0 `)
+        result += ' 0 '">0</button>
+    
+    <button onclick="
+        console.log(`${result} . `)
+        result += ' . '">.</button>
+
+    <button onclick="
+        
+        result = eval(result);
+        console.log(`${result}  `)">=</button>
+
+    <button onclick="
+        console.log(`${result} / `)
+        result += ' / ';">/</button>
+        
+    <br>
+
+    <p>
+      <button onclick="
+        result = '';
+        console.log('Cleared.');
+      ">C</button>
+    </p>
+
+
+
+
+
+    <style>
+        button{
+            height: 50px;
+            width: 50px;
+            background-color: orange;
+            font-size: 30px;
+            border-radius: 25%;
+            margin: 5px;
+        }
+
+        
+    </style>
+    
+
+
+    <script>
+        let result = '';
+    </script>
+
+
+
+
+
+
+
+
+</body>
+</html>
